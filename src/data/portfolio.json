@@ -1,0 +1,166 @@
+{
+  "personal": {
+    "name": "Deepak",
+    "nickname": "Deepak",
+    "title": "Aspiring Cloud Engineer & Full-Stack Developer",
+    "bio": "I see coding not just as writing code, but as a way to solve real-world problems. I focus on understanding concepts deeply and applying them through practical implementation. Step by step, ensuring clarity, efficiency, and scalability.",
+    "email": "sangwandeepak593@gmail.com",
+    "phone": "8168373722",
+    "location": "Haryana, India",
+    "github": "https://github.com/deepak7712",
+    "linkedin": "http://www.linkedin.com/in/deepak-d24",
+    "resume": "/Deepak_Resume.pdf"
+  },
+  "education": [
+    {
+      "id": "edu1",
+      "degree": "Bachelor of Technology - Computer Science and Engineering",
+      "institution": "Lovely Professional University",
+      "duration": "Since August 2023",
+      "metricLabel": "CGPA",
+      "metricValue": "7.52"
+    },
+    {
+      "id": "edu2",
+      "degree": "Intermediate -- PCM",
+      "institution": "Datta Public School Hissar, Haryana",
+      "duration": "April 2020 – March 2022",
+      "metricLabel": "Percentage",
+      "metricValue": "90%"
+    },
+    {
+      "id": "edu3",
+      "degree": "Matriculation",
+      "institution": "Vidhya Bharti Public School Hissar, Haryana",
+      "duration": "April 2019 – March 2020",
+      "metricLabel": "Percentage",
+      "metricValue": "92%"
+    }
+  ],
+  "skills": {
+    "languages": [
+      { "name": "C", "icon": "devicon-c-plain" },
+      { "name": "C++", "icon": "devicon-cplusplus-plain" },
+      { "name": "Java", "icon": "devicon-java-plain" },
+      { "name": "Python", "icon": "devicon-python-plain" },
+      { "name": "HTML5", "icon": "devicon-html5-plain" },
+      { "name": "CSS3", "icon": "devicon-css3-plain" }
+    ],
+    "cloud": [
+      { "name": "AWS", "icon": "devicon-amazonwebservices-plain-wordmark" },
+      { "name": "Docker", "icon": "devicon-docker-plain" }
+    ],
+    "tools": [
+      { "name": "Git", "icon": "devicon-git-plain" },
+      { "name": "GitHub", "icon": "devicon-github-original" },
+      { "name": "Postman", "icon": "devicon-postman-plain" },
+      { "name": "MySQL", "icon": "devicon-mysql-plain" },
+      { "name": "MongoDB", "icon": "devicon-mongodb-plain" }
+    ],
+    "soft": [
+      "Problem Solving",
+      "Adaptability",
+      "Team Collaboration"
+    ]
+  },
+  "experience": [
+    {
+      "role": "C++ with DSA Training",
+      "organization": "CSE Pathshala",
+      "duration": "June 2025 – July 2025",
+      "description": "Completed structured training in Data Structures and Algorithms using C++, focusing on writing optimized and scalable code. Solved coding exercises while analyzing time and space complexities to develop efficient problem-solving approaches. Practiced and implemented core DSA concepts including arrays, linked lists, stacks, queues, trees, heaps, graphs, recursion, backtracking, and dynamic programming.",
+      "certificateLink": "https://drive.google.com/file/d/1-HgF__5xLwSsgiaDoHUV8pJgUVN7STP5/"
+    }
+  ],
+  "certifications": [
+    {
+      "title": "Introduction to Internet of Things",
+      "issuer": "Nptel",
+      "date": "OCT 2025",
+      "description": "Explored the fundamental concepts of IoT, including sensor networks, connectivity protocols, and cloud integration for smart systems.",
+      "link": "/assets/Certs/Nptel_cert.png"
+    },
+    {
+      "title": "Responsive Web Design",
+      "issuer": "Free Code Camp",
+      "date": "Nov 2023",
+      "description": "Mastered the principles of modern web design, including HTML5, CSS3, Flexbox, Grid, and mobile-first responsive layouts.",
+      "link": "/assets/Certs/responsive_cert.png"
+    },
+    {
+      "title": "Spoken English Course",
+      "issuer": "Gujarat Technological University",
+      "date": "OCT 2023",
+      "description": "Enhanced professional communication skills, focusing on clarity, presentation, and effective interpersonal interaction in a technical environment.",
+      "link": "/assets/Certs/Spoken_eng_cert.png"
+    },
+    {
+      "title": "Introduction to Python",
+      "issuer": "Infosys Spring Board",
+      "date": "Feb 2024",
+      "description": "Gained a solid foundation in Python programming, covering data types, control structures, functions, and basic algorithmic problem solving.",
+      "link": "/assets/Certs/python_cert.png"
+    },
+    {
+      "title": "Computer Programming",
+      "issuer": "Neo Colab from LPU",
+      "date": "May 2024",
+      "description": "Deep dive into core programming paradigms, logic building, and efficient code implementation using standard industry practices.",
+      "link": "/assets/Certs/computer_programming_cert.png"
+    },
+    {
+      "title": "AWS Academy Graduate-Cloud Architecting-Training Badge",
+      "issuer": "AWS Academy",
+      "date": "Jan 2026",
+      "description": "Comprehensive training in cloud architecture, covering AWS services, security, scalability, and cost-optimization for enterprise-level applications.",
+      "link": "/assets/Certs/Aws_cert.png"
+    }
+  ],
+  "projects": [
+    {
+      "id": "p1",
+      "title": "Smart Agriculture AWS Project",
+      "description": "An IoT-based smart agriculture system integrating AWS services for data processing, real-time monitoring, and automated irrigation control.",
+      "tags": ["AWS", "IoT", "Cloud"],
+      "githubLink": "https://github.com/deepak7712/smart-agriculture-aws-project",
+      "category": "Cloud"
+    },
+    {
+      "id": "p2",
+      "title": "Fitness Chatbot",
+      "description": "An AI-powered fitness chatbot designed to provide personalized workout routines, diet plans, and health tracking.",
+      "tags": ["AI", "Python", "Chatbot"],
+      "githubLink": "https://github.com/deepak7712/fitness-chatbot",
+      "category": "AI Applications"
+    },
+    {
+      "id": "p3",
+      "title": "OS Scheduling Calculator",
+      "description": "A comprehensive tool to simulate and calculate various operating system CPU scheduling algorithms, including FCFS, SJF, and Round Robin.",
+      "tags": ["C++", "OS Algorithms", "CPU Scheduling"],
+      "githubLink": "https://github.com/deepak7712/os-scheduling-calculator",
+      "category": "Core CS"
+    }
+  ],
+  "achievements": [
+    {
+      "title": "Earned 4-star rating in hackerrank",
+      "date": "July 2025",
+      "description": "Achieved a 4-star rating on HackerRank, demonstrating proficiency in competitive programming and problem-solving."
+    },
+    {
+      "title": "Integrated iot sensor data in smart agriculture automation",
+      "date": "June 2025",
+      "description": "Successfully designed and implemented an IoT-based automation system for smart agriculture."
+    },
+    {
+      "title": "Completed hands on practice lab on AWS",
+      "date": "March 2024",
+      "description": "Gained practical experience in cloud computing through hands-on labs on Amazon Web Services."
+    }
+  ],
+  "hackathons": {
+    "summary": "Actively participating in coding contexts and technical events, continually seeking new challenges to test my skills.",
+    "events": []
+  }
+}
