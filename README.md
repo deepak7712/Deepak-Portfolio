@@ -25,11 +25,18 @@ To run this project locally on your system:
    ```bash
    git clone [your-repository-link]
    ```
-2. **Install Dependencies**:
+2. **Set up Environment Variables**:
+   Create a `.env` file in the root directory and add your [EmailJS](https://www.emailjs.com/) keys:
+   ```env
+   VITE_EMAILJS_SERVICE_ID=your_service_id
+   VITE_EMAILJS_TEMPLATE_ID=your_template_id
+   VITE_EMAILJS_PUBLIC_KEY=your_public_key
+   ```
+3. **Install Dependencies**:
    ```bash
    npm install
    ```
-3. **Launch Terminal**:
+4. **Launch Terminal**:
    ```bash
    npm run dev
    ```

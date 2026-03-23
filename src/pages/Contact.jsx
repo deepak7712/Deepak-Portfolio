@@ -1,6 +1,7 @@
 import React, { useState, useRef } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Mail, Phone, MapPin, Send, Github, Linkedin, CheckCircle, Loader2, Globe } from 'lucide-react';
+import emailjs from '@emailjs/browser';
 
 const Contact = () => {
   const [formData, setFormData] = useState({
@@ -16,11 +17,31 @@ const Contact = () => {
   const handleSubmit = (e) => {
     e.preventDefault();
     setStatus('sending');
-    setTimeout(() => {
-      setStatus('success');
-      setFormData({ name: '', email: '', subject: '', message: '' });
+
+    const serviceId = import.meta.env.VITE_EMAILJS_SERVICE_ID;
+    const templateId = import.meta.env.VITE_EMAILJS_TEMPLATE_ID;
+    const publicKey = import.meta.env.VITE_EMAILJS_PUBLIC_KEY;
+
+    if (!serviceId || !templateId || !publicKey) {
+      console.error('EmailJS configuration is missing in environment variables.');
+      setStatus('error');
       setTimeout(() => setStatus('idle'), 5000);
-    }, 1500);
+      return;
+    }
+
+    emailjs.sendForm(serviceId, templateId, formRef.current, {
+      publicKey: publicKey,
+    })
+      .then((result) => {
+        console.log('SUCCESS!', result.text);
+        setStatus('success');
+        setFormData({ name: '', email: '', subject: '', message: '' });
+        setTimeout(() => setStatus('idle'), 5000);
+      }, (error) => {
+        console.error('FAILED...', error.text || error);
+        setStatus('error');
+        setTimeout(() => setStatus('idle'), 5000);
+      });
   };
 
   const handleChange = (e) => {
@@ -87,6 +108,8 @@ const Contact = () => {
                    <>In Progress <Loader2 className="animate-spin" size={18} /></>
                  ) : status === 'success' ? (
                    <>Sent Successful <CheckCircle size={18} /></>
+                 ) : status === 'error' ? (
+                   <>Send Failed <MapPin size={18} /></>
                  ) : (
                    <>Execute Send <Send size={18} /></>
                  )}
